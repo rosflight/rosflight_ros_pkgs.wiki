@@ -3,7 +3,8 @@
 
 ## v1.0
  - UDP comm link
- - Remove sensor plugins
+ - Gazebo SIL simulator
+ - Remove sensor plugins from mavrosflight
  - Magnetometer calibration
  - Refactor `rosconsole` messages
  
